@@ -277,6 +277,7 @@ More focused on learning practical *nix skills than the above section.
 - [All You Need to Know About Python Asterisks](https://bas.codes/posts/python-asterisks) - Use the `*` for more than just multiplication. (5 minutes, 2022).
 - [Borgs and Singletons](https://bas.codes/posts/python-dict-slots#introducing-the-borg) - Is there a use case where we want all instances to share the same storage? Singletons in Python. (7 minutes, 2022).
 - [Borg Pitfalls](https://bas.codes/posts/python-involuntary-borgs) - Python, in general, is a pass-by-reference language. What does that mean, and what do you need to look out for? (5 minutes, 2022).
+- [Check every QR code against its spreadsheet row before printing](https://www.charliiai.com/en-US/article/check-qr-batch-before-printing) - A Python and Node.js workflow for comparing QR-only PNG archives with CSV rows, preserving full URL values and demonstrating a deliberate mismatch. (2026).
 - [Compiling Python Syntax to x86-64 Assembly For Fun and (zero) Profit](https://benhoyt.com/writings/pyast64/) - Using Python’s built-in AST module to parse a subset of Python syntax and turn it into an x86-64 assembly program. (8 minutes, 2017).
 - [Debugging with GDB](https://wiki.python.org/moin/DebuggingWithGdb) - Official Python wiki reference source for using `gdb`.
 - [Don't Let dicts Spoil Your Code](https://roman.pt/posts/dont-let-dicts-spoil-your-code/) - What’s wrong with dicts? Dicts are opaque. Dicts are mutable. (7 minutes, 2021).
