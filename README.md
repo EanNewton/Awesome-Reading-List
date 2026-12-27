@@ -127,6 +127,7 @@ Rule #0: Be awesome to one another and party on.
 - [Hemingway App](https://hemingwayapp.com/) - The app highlights lengthy, complex sentences and common errors.
 - [heyawhite/tech-writing-tools](https://github.com/heyawhite/tech-writing-tools) - This repository contains lists of suggested tools for technical writers. (2022).
 - [How to Release a New Open Source Project](https://opensource.zalando.com/docs/releasing/index/) - This is the process for how Zalando employees release a new open source project. (5 minutes).
+- [HTML to PDF with a sample invoice](https://snaphtml.one/html-to-pdf#download-example) - Compare a downloadable HTML invoice and its rendered PDF to check paper size and print output.
 - [kylelobo/The-Documentation-Compendium](https://github.com/kylelobo/The-Documentation-Compendium) - Various templates & tips on writing high-quality documentation that people want to read. (2021).
 - [Markdown](https://daringfireball.net/projects/markdown/) - John Gruber's original spec for Markdown. (5 minutes, 2004).
 - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) - A quick reference and showcase of *Markdown Here's* version of GitHub-flavored Markdown. (7 minutes, 2017).
